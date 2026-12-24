@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
-"""One-line classic fast-food cheeseburger recipe, at most 160 characters.
+"""Steam It Pillowy, Wrap It Steamy: one-line cheeseburger, <=160 chars.
 
-Soft bun, thin salt-and-pepper beef, American cheese, tangy pickles,
-minced onion, sweet ketchup, sharp mustard. Nothing gourmet, ever.
+Pillowy steamed soft bun, thin beef sizzling juicy with salt and
+pepper, gooey American cheese draped over it, 2 tangy pickles,
+minced onion, ketchup, mustard, wrapped steamy. Nothing gourmet.
 """
 
 import os
 
 TEXT = (
-    "Toast soft bun, sear thin salt-and-pepper beef, "
-    "melt American cheese on top, add tangy pickles, minced onion, "
-    "sweet ketchup, sharp mustard, wrap warm 1 minute."
+    "Steam soft bun pillowy, smash thin beef sizzling juicy, "
+    "salt, pepper, drape gooey American cheese, 2 tangy pickles, "
+    "minced onion, ketchup, mustard; wrap steamy."
 )
 
 # Hard gate: the bounty caps the recipe at one line of 160 characters.
