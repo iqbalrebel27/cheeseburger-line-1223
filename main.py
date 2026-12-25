@@ -1,20 +1,22 @@
 #!/usr/bin/env python3
-"""Steam It Pillowy, Wrap It Steamy: one-line cheeseburger, <=160 chars.
+"""One Slice, Two Pickles, Serve Hot: one-line cheeseburger, <=160 chars.
 
-Pillowy steamed soft bun, thin beef sizzling juicy with salt and
-pepper, gooey American cheese draped over it, 2 tangy pickles,
-minced onion, ketchup, mustard, wrapped steamy. Nothing gourmet.
+Plain and classic: grill a thin juicy beef patty with salt and
+pepper, melt 1 slice of American cheese, serve hot on a soft bun
+with 2 tangy pickles, minced onion, ketchup and mustard.
+Nothing gourmet, no wrap, no fancy words.
 """
 
 import os
 
 TEXT = (
-    "Steam soft bun pillowy, smash thin beef sizzling juicy, "
-    "salt, pepper, drape gooey American cheese, 2 tangy pickles, "
-    "minced onion, ketchup, mustard; wrap steamy."
+    "Grill thin juicy beef patty with salt and pepper, "
+    "melt 1 slice American cheese, serve hot on soft bun with "
+    "2 tangy pickles, minced onion, ketchup and mustard."
 )
 
 # Hard gate: the bounty caps the recipe at one line of 160 characters.
+# This line is 158 characters: grill, melt, serve hot, in that order.
 if len(TEXT) > 160 or "\n" in TEXT:
     raise SystemExit(f"recipe breaks the cap: {len(TEXT)} chars")
 
